@@ -43,6 +43,14 @@ Run `make first-use` and open `dist/AxisZero First Use.app` for a separate sandb
 - `make preview verify-install` creates a local disk image and verifies its contents on a disposable copy. Distribution signing and notarization are separate maintainer operations.
 - For the published download, put the disk image and `SHA256SUMS` in one folder. Run `shasum -a 256 AxisZero-OS-0.4-5.dmg` there and compare the full digest to the matching entry. If they differ, stop.
 
+## What happens after a pull request?
+
+1. **Mac build and tests** runs the checks and builds the app on a hosted Mac. A first-time contributor may need to wait for workflow approval. To reproduce a failure, run `make check app` with Xcode 27.
+2. **AxisZero intake** checks the submission and routes it for review. It runs separately and can take longer. A green intake check means the pass finished. Read the labels and comments for any remaining questions.
+3. Push corrections to the same branch. If the base changed, bring your branch up to date before merging.
+
+A maintainer reviews changes to the app. Only simple spacing corrections in a guide can merge automatically. For security concerns, follow [private reporting instructions](../SECURITY.md).
+
 ## Verification limits
 
 The source checks use fictional records and simulated provider replies. They exercise the connection routes, key handling, voice state, scheduling, file formats and recovery. A provider listing a model does not guarantee a successful generation. Check your model ID and account permissions before use.
