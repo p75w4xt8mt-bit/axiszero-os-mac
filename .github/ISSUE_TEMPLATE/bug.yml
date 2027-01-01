@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a problem you can reproduce with fictional data.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Leave out names, keys, logs, backups, screenshots and security details.
+  - type: input
+    id: system
+    attributes:
+      label: AxisZero build, macOS version and chip
+      placeholder: 0.4 (5), macOS version, Apple chip
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it with fictional data?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
