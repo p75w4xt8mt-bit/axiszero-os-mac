@@ -1,0 +1,26 @@
+name: Mac build and checks
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event.repository.private == false
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the public revision
+        run: |
+          git init -q .
+          git fetch --quiet --no-tags --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Run checks and build locally signed app
+        run: |
+          swift --version
+          make check app
+          git diff --exit-code

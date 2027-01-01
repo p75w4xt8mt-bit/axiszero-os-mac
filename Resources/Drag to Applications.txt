@@ -1,0 +1,8 @@
+Install AxisZero OS on your Mac
+
+1. Drag the AxisZero OS app onto the Applications folder in this window.
+2. Wait for the copy to finish, then eject the AxisZero OS disk in Finder.
+3. Open Applications and double-click AxisZero OS. If your Mac asks whether
+   to open the downloaded app, choose Open.
+
+To try it without an account, choose “Skip to Sample mode” on the welcome screen.

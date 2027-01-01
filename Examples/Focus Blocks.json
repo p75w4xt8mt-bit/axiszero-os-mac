@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "focus-blocks",
+  "version": 1,
+  "app": "0.3",
+  "role": "Daily Planner",
+  "action": "schedule",
+  "minutes": 45,
+  "expectedStart": 600
+}

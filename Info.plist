@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>AxisZero OS</string>
+	<key>CFBundleExecutable</key>
+	<string>AxisZero</string>
+	<key>CFBundleIconFile</key>
+	<string>AxisZero.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.dukeonai.AxisZero</string>
+	<key>CFBundleName</key>
+	<string>AxisZero OS</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4</string>
+	<key>CFBundleVersion</key>
+	<string>5</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>AxisZero listens only when you start voice. Mac voice stays on this Mac. ElevenLabs voice sends audio to ElevenLabs, and its conversation mode sends each turn to Agent HR.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Mac voice turns your speech into text on this Mac. No audio is sent to a speech server.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>AxisZero checks busy times on calendars you choose. After you preview and confirm, Morning briefing can add one focus block to a selected writable calendar.</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
