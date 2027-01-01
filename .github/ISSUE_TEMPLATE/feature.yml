@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a change to the Mac app.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Use fictional examples and omit personal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good result look like?
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security reports
+    url: https://github.com/p75w4xt8mt-bit/axiszero-os-mac/blob/main/SECURITY.md
+    about: Send a short, non-sensitive notice privately. Keep vulnerability details out of public issues.
+  - name: Setup and troubleshooting
+    url: https://github.com/p75w4xt8mt-bit/axiszero-os-mac/blob/main/docs/README.md
+    about: Check installation, voice, model connections and backups.

@@ -1,5 +1,7 @@
 name: Mac build and checks
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -7,19 +9,25 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: mac-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
-    if: github.event.repository.private == false
-    runs-on: macos-latest
+    name: Mac build and tests
+    runs-on: xcode-27
     timeout-minutes: 15
     steps:
-      - name: Check out the public revision
+      - name: Fetch the exact revision without storing credentials
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git init -q .
-          git fetch --quiet --no-tags --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git -c credential.helper='!gh auth git-credential' fetch --no-tags --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-      - name: Run checks and build locally signed app
+      - name: Run checks and build a locally signed app
         run: |
           swift --version
           make check app

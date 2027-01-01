@@ -2,7 +2,7 @@
 
 ## What you need
 
-- An Apple silicon Mac running macOS 14 or later with a compatible Swift 6 toolchain and macOS SDK. We tested macOS 27.2.1 with Swift 6.4 and the macOS 27 SDK. Older combinations are unverified.
+- An Apple silicon Mac running macOS 14 or later with Swift 6.4 and the macOS 27 SDK. We tested macOS 27.2.1 with Swift 6.4 and the macOS 27 SDK. Use Xcode 27. Swift 6.3.3 fails to type-check the voice command parser.
 - Apple Command Line Tools or Xcode. If the tools are missing, run `xcode-select --install` in Terminal and follow the Mac prompts. The tools may require a download.
 - A fresh, extracted project folder containing `Makefile` and `Package.swift`. Quit any earlier AxisZero build first. All full builds under the same Mac account use the same [saved workspace](storage.md). Back it up before trying another version.
 
@@ -13,7 +13,7 @@ The local build and offline sample require no paid Apple membership, API key, AI
 Open the extracted folder in Codex or Claude Code. Paste this request.
 
 ```text
-Build AxisZero OS from the folder I opened. Read docs/development.md and inspect the Makefile first. Check for Apple silicon, Swift 6 or later and the macOS SDK. If tools are missing or another AxisZero copy is running, explain what I need to do and stop. Do not inspect my personal workspace or credentials.
+Build AxisZero OS from the folder I opened. Read docs/development.md and inspect the Makefile first. Check for Apple silicon, Swift 6.4 and the macOS SDK. If tools are missing or another AxisZero copy is running, explain what I need to do and stop. Do not inspect my personal workspace or credentials.
 
 Run make check app as my normal user. Verify the bundled Focus Blocks.json matches Examples/Focus Blocks.json. If a check or build fails, stop and give me the first error. Do not change source code, install packages, change security settings, sign in or use paid services.
 
