@@ -77,7 +77,7 @@ func checkRoutinePrompts() throws {
     let queued = shown.alertRuns(after: at(6, 5, 10), calendar: calendar)
     precondition(queued.count == 1 && queued[0].date == at(6, 6, 9) && queued[0].id == id.uuidString)
     precondition(queued[0].repeatAt == DateComponents(hour: 9, minute: 0))
-    let skipAhead = shown.advancingPrompt(id, at: at(6, 1, 8))
+    let skipAhead = shown.advancingPrompt(id, at: at(6, 1, 8), calendar: calendar)
     let dated = skipAhead.alertRuns(after: at(6, 1, 8), calendar: calendar)
     precondition(dated.count == 60 && dated.first?.date == at(6, 2, 9) && dated.allSatisfy { $0.repeatAt == nil })
     precondition(skipAhead.alertRuns(after: at(6, 1, 10), calendar: calendar).first?.repeatAt != nil)
