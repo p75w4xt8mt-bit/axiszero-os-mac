@@ -32,7 +32,7 @@ Tasks and notes are readable files on your Mac. Check the [privacy guide](PRIVAC
 
 ## Build from source
 
-Use an Apple silicon Mac with Swift 6 and a compatible macOS SDK. Quit any other copy of AxisZero OS. In the project directory, run
+Use an Apple silicon Mac with the Swift 6.4 toolchain from Xcode 27. Quit any other copy of AxisZero OS. In the project directory, run
 
 ```sh
 make check app

@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     name: Mac build and tests
-    runs-on: macos-latest
+    runs-on: xcode-27
     timeout-minutes: 15
     steps:
       - name: Fetch the exact revision without storing credentials
